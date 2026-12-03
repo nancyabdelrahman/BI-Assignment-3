@@ -1,6 +1,6 @@
 # 📊 Superstore Executive BI Dashboard
 
-🔗 **Live app:** `PASTE-YOUR-STREAMLIT-URL-HERE`
+🔗 **Live app:** `(https://bi-assignment-3-c9uqgak2dvkjrayhuzzfbt.streamlit.app/)`
 
 ![Dashboard screenshot](screenshot.png)
 
